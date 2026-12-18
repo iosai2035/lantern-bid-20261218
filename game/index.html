@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Bid — bid exactly, one trick too many busts you</title>
+<meta name="description" content="Exact-bid trick-taking against three honest AI rivals. The Lantern names trump; catch its rank for +3.">
+<meta name="theme-color" content="#08141d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🏮</text></svg>">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #08141d;
+    display: grid; place-items: center;
+  }
+  #game {
+    display: block; touch-action: manipulation;
+    width: min(100vw, calc(100vh * 1280 / 896));
+    height: min(100vh, calc(100vw * 896 / 1280));
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="The Lantern Bid: exact-bid trick-taking card game against three AI rivals. Bid exactly how many tricks you will take; the Lantern card names trump and catching its rank scores bonus points."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
